@@ -29,6 +29,8 @@ import { EnglishB2Bab03Visuals } from "./b2-bab-03";
 import { EnglishB2Bab04Visuals } from "./b2-bab-04";
 import { EnglishB2Bab05Visuals } from "./b2-bab-05";
 import { EnglishB2Bab06Visuals } from "./b2-bab-06";
+import { EnglishB2Bab07Visuals } from "./b2-bab-07";
+import { EnglishB2Bab08Visuals } from "./b2-bab-08";
 
 export const ENGLISH_VISUALS: Record<string, React.ComponentType> = {
   ...EnglishA1Bab01Visuals,
@@ -61,6 +63,8 @@ export const ENGLISH_VISUALS: Record<string, React.ComponentType> = {
   ...EnglishB2Bab04Visuals,
   ...EnglishB2Bab05Visuals,
   ...EnglishB2Bab06Visuals,
+  ...EnglishB2Bab07Visuals,
+  ...EnglishB2Bab08Visuals,
 };
 
 export function makeVisual<Props extends object>(

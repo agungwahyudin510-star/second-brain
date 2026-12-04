@@ -62,6 +62,26 @@ const b2Questions: AssessmentQuestion[] = [
   qe("eng-b2-6-q08", "Writing • Subject-verb agreement", "The number of applicants ___ increased.", ["have", "are", "has", "were"], 2, "Subjek inti number berbentuk tunggal sehingga menggunakan has.", ["Have memerlukan subjek jamak.", "Are tidak membentuk present perfect dan tidak cocok dengan subjek tunggal.", "Were adalah bentuk lampau jamak dan tidak cocok dengan struktur kalimat."]),
   qe("eng-b2-6-q09", "Writing • Formal email closing", "In the British convention used here, which closing is conventionally paired with 'Dear Sir or Madam'?", ["Cheers", "Yours faithfully", "See ya", "Later"], 1, "Yours faithfully lazim dipasangkan dengan Dear Sir or Madam dalam konvensi British yang menjadi acuan soal ini; konvensi regional lain dapat berbeda [PERLU VERIFIKASI].", ["Cheers lebih santai daripada penutup surat formal dalam konvensi ini.", "See ya bersifat sangat informal.", "Later tidak sesuai sebagai penutup formal dalam konvensi ini."]),
   qe("eng-b2-6-q10", "Writing • Revising", "The main purpose of revising an essay is to ___.", ["correct spelling errors and nothing else", "make the essay much longer than required", "replace the topic without improving the argument", "improve the argument, organisation, and clarity"], 3, "Revisi menilai serta memperbaiki isi, susunan, dan kejelasan, bukan sekadar kesalahan permukaan.", ["Ejaan termasuk proofreading dan bukan satu-satunya tujuan revisi.", "Memperpanjang tulisan bukan tujuan jika tidak menambah mutu.", "Mengganti topik tanpa memperbaiki argumen bukan tujuan revisi yang dimaksud."]),
+  qe("eng-b2-7-q01", "Presentation • Opening", "Which phrase is a typical way to open a presentation?", ["I'd like to begin by outlining today's main agenda.", "In conclusion, I will close the session and say goodbye.", "The final slide presents results and outlines next steps.", "That is all I wanted to say during today's session."], 0, "Ungkapan itu memberi sapaan atau arah awal dengan menyatakan agenda yang akan dibahas.", ["In conclusion menandai penutup, bukan pembuka.", "The final slide refers to closing material rather than an opening.", "That is all I wanted to say menandai akhir pembicaraan."]),
+  qe("eng-b2-7-q02", "Presentation • Signposting", "'Turning to the next issue' is used to ___.", ["bring the current talk to a clear close", "apologise for a problem or misunderstanding", "give one example to support the main point", "move to a new section of the discussion"], 3, "Turning to menandai peralihan ke isu atau bagian berikutnya.", ["Ungkapan itu mengalihkan topik, bukan menutup seluruh presentasi.", "Frasa tersebut tidak menyampaikan permintaan maaf.", "Frasa itu bukan penanda khusus untuk memberi contoh."]),
+  qe("eng-b2-7-q03", "Presentation • Restatement", "'In other words' is used to ___.", ["introduce a contrast with the previous idea", "restate an idea in clearer, simpler language", "introduce an unrelated topic for discussion", "show a result that follows from the first point"], 1, "In other words memperkenalkan restatement yang menjelaskan gagasan sebelumnya dengan kata lain.", ["Kontras biasanya ditandai dengan however atau ungkapan sejenis.", "Frasa tersebut menghubungkan makna, bukan memperkenalkan topik yang tidak terkait.", "Akibat memerlukan hubungan hasil, bukan parafrasa."]),
+  qe("eng-b2-7-q04", "Presentation • Analogy", "'Think of it as a filter.' The speaker is using ___.", ["a statistic", "a quotation", "an analogy", "a command"], 2, "Think of it as membandingkan konsep dengan filter untuk membantu audiens membayangkannya.", ["Kalimat tidak menyajikan angka atau statistik.", "Tidak ada kata-kata yang diatribusikan kepada sumber lain.", "Kalimat membandingkan, bukan memerintah."]),
+  qe("eng-b2-7-q05", "Persuasion • Rhetorical devices", "Which named technique groups a short series for emphasis?", ["a rhetorical question", "understatement", "repetition of one word", "the rule of three"], 3, "Rule of three mengelompokkan tiga unsur sejajar untuk memberi irama atau penekanan.", ["Rhetorical question adalah pertanyaan yang terutama mengarahkan perhatian.", "Understatement mengecilkan atau melembutkan suatu penilaian.", "Pengulangan satu kata berbeda dari pengelompokan tiga unsur."]),
+  qe("eng-b2-7-q06", "Persuasion • Rhetorical questions", "'Isn't it time we acted?' is ___.", ["a rhetorical question used to invite reflection", "a genuine request for detailed factual information", "a polite refusal of a suggested action", "a summary statement of the main findings"], 0, "Dalam konteks persuasi, pertanyaan itu mengajak audiens mempertimbangkan tindakan dan tidak terutama meminta informasi.", ["Ini bukan permintaan informasi faktual yang menunggu jawaban tertentu.", "Kalimat tidak menolak suatu saran.", "Kalimat tidak merangkum temuan yang sudah dibahas."]),
+  qe("eng-b2-7-q07", "Discussion • Polite challenge", "Which phrase politely challenges a point?", ["That is complete nonsense to me, so I reject it.", "You are wrong about this point once again.", "I see what you mean, but I'd question that.", "Please stop talking about this issue and move on."], 2, "Ungkapan itu mengakui pemahaman lalu menyampaikan keraguan terhadap poin secara sopan.", ["Nonsense merendahkan gagasan tanpa memberi alasan.", "You are wrong menyerang langsung dan tidak menjelaskan keberatan.", "Please stop talking menghentikan giliran, bukan menantang alasan dengan santun."]),
+  qe("eng-b2-7-q08", "Discussion • Partial agreement", "'That's a fair point, but...' shows the speaker ___.", ["rejects the whole point without considering its reasons", "partly agrees with the idea, then raises a concern", "changes to a different subject instead of responding", "ends the discussion without further comment"], 1, "Frasa itu mengakui sebagian nilai argumen lalu memperkenalkan batas atau perbedaan pendapat.", ["Fair point mengakui sebagian nilai gagasan, sehingga penolakan total tidak sesuai.", "Frasa tersebut masih menanggapi topik yang sama, bukan berpindah topik.", "But biasanya membuka tanggapan, bukan menutup diskusi tanpa komentar."]),
+  qe("eng-b2-7-q09", "Meetings • Q&A", "Which phrase creates a brief pause before answering an audience member?", ["That's an interesting question; let me think for a moment.", "I refuse to answer any more questions during this session.", "Next question, please, right away; I have no time to wait.", "You should have asked that before today's session began."], 0, "Frasa tersebut secara jujur meminta jeda singkat sebelum menjawab.", ["Pernyataan ini menolak pertanyaan, bukan mengambil waktu untuk berpikir.", "Jawaban ini meminta pertanyaan berikutnya tanpa jeda untuk berpikir.", "Kalimat ini menyalahkan penanya dan tidak memberi waktu berpikir."]),
+  qe("eng-b2-7-q10", "Meetings • Follow-up", "The chair says, 'Let's circle back to this at our next meeting.' This means ___.", ["forget the issue and never discuss it again", "vote on the issue before the meeting ends", "cancel the meeting and send no follow-up", "return to the topic in a later discussion"], 3, "Circle back berarti kembali membahas topik itu pada waktu berikutnya.", ["Ungkapan itu menunda pembahasan, bukan melupakannya selamanya.", "Frasa tersebut tidak meminta pemungutan suara saat ini.", "Circle back tidak membatalkan rapat."]),
+  qe("eng-b2-8-q01", "Applied English • Hedging", "Which sentence best expresses a hedged academic claim?", ["This proves that remote work is better in every situation.", "Remote work is always more productive for every worker in every role.", "The evidence suggests that remote work may improve productivity.", "Everyone knows that remote work works well for all teams."], 2, "Suggests dan may membatasi kepastian klaim sesuai bukti yang belum tentu berlaku universal.", ["Proves menyatakan kepastian yang tidak ditunjukkan dalam opsi.", "Always dan every worker membuat generalisasi mutlak.", "Everyone knows tidak memberi bukti dan menyatakan klaim luas."]),
+  qe("eng-b2-8-q02", "Applied English • Rebuttal", "A rebuttal in an argumentative essay ___.", ["repeats your thesis without answering the opposing view", "answers an opposing view with clear, relevant reasons", "lists sources without explaining their relevance", "introduces the conclusion before discussing the argument"], 1, "Rebuttal menjawab keberatan dengan alasan yang relevan terhadap posisi penulis.", ["Mengulang tesis tidak menanggapi keberatan.", "Daftar sumber tanpa penjelasan tidak menjawab pandangan lawan.", "Kesimpulan bukan pengganti tanggapan terhadap keberatan."]),
+  qe("eng-b2-8-q03", "Applied English • Mixed conditionals", "If the committee had listened, the problem ___ now.", ["would not have existed", "will not exist", "did not exist", "would not exist"], 3, "Kondisi lampau dengan hasil hipotetis yang berlaku kini memakai would + bentuk dasar: would not exist.", ["Would not have existed menempatkan hasil di masa lampau, tidak cocok dengan now.", "Will not exist menyatakan prediksi masa depan, bukan hasil hipotetis kini.", "Did not exist menyatakan fakta lampau, bukan hasil mixed conditional."]),
+  qe("eng-b2-8-q04", "Applied English • Future perfect passive", "To express a completed result before a future deadline, choose: The proposal ___ by the board before month-end.", ["will have been fully approved", "will have approved at the meeting", "is currently being approve", "had approving the revised plan"], 0, "Future perfect passive memakai will have been + past participle untuk hasil yang selesai sebelum batas waktu mendatang.", ["Will have approved at the meeting memakai bentuk aktif dan tidak membentuk pasif dengan by the board.", "Being harus diikuti past participle approved, bukan approve; bentuk ini juga tidak menyatakan hasil yang selesai pada tenggat.", "Had approving bukan bentuk gramatikal untuk struktur pasif ini."]),
+  qe("eng-b2-8-q05", "Applied English • Phrasal verbs", "Which phrasal verb means 'investigate'?", ["put off", "turn down", "look into", "give up"], 2, "Look into berarti menyelidiki atau memeriksa suatu persoalan.", ["Put off berarti menunda.", "Turn down berarti menolak.", "Give up berarti berhenti mencoba atau menyerah."]),
+  qe("eng-b2-8-q06", "Applied English • Collocations", "The study ___ a significant effect on sleep.", ["made", "did", "took", "had"], 3, "Have an effect adalah kolokasi yang tepat untuk menyatakan adanya pengaruh.", ["Make a significant effect bukan pasangan kata yang tepat dalam kalimat ini.", "Do an effect tidak menjadi kolokasi untuk makna ini.", "Take an effect tidak digunakan dengan struktur ini."]),
+  qe("eng-b2-8-q07", "Applied English • Evaluating sources", "A writer says 'Studies show...' without naming any study. What should a critical reader do?", ["ask for the source that supports the stated claim", "accept the claim without checking who produced it", "ignore the whole text and refuse to consider its claim", "assume the statement is false without examining support"], 0, "Pembaca kritis meminta sumber agar metode dan relevansi dukungan dapat diperiksa.", ["Menerima klaim tanpa mengetahui sumber tidak mengevaluasi dukungannya.", "Mengabaikan seluruh teks tidak menilai bukti yang tersedia.", "Ketiadaan sumber yang disebut perlu klarifikasi, bukan asumsi otomatis bahwa klaim salah."]),
+  qe("eng-b2-8-q08", "Applied English • Tone and implication", "'Naturally, the committee ignored the report again.' The tone is most likely ___.", ["admiring", "ironic or critical", "neutral", "enthusiastic"], 1, "Naturally dan again memberi isyarat sikap kritis atau ironi terhadap pengabaian berulang.", ["Kalimat tidak menunjukkan kekaguman.", "Naturally dan ignored again mengandung evaluasi, bukan nada netral.", "Tidak ada petunjuk antusiasme."]),
+  qe("eng-b2-8-q09", "Applied English • Formal register", "Which is the most formal way to say 'The boss turned down our idea'?", ["The manager said no thanks to our idea.", "The boss did not like our idea very much.", "Our idea got shot down by the boss.", "Our proposal was declined by the manager."], 3, "Declined our proposal menggunakan pilihan kata yang lebih formal daripada ungkapan percakapan pada opsi lain.", ["Said no thanks bersifat percakapan.", "Did not like our idea sangat umum dan informal.", "Got shot down adalah ungkapan informal."]),
+  qe("eng-b2-8-q10", "Applied English • Implication", "After a long pause, a guest is asked for a recommendation and says, 'Well, it's not the worst restaurant I've been to.' The speaker implies it is ___.", ["excellent", "terrible", "only mediocre", "brand new"], 2, "Jeda dan konteks permintaan rekomendasi membuat not the worst terdengar sebagai pujian terbatas, bukan dukungan antusias.", ["Excellent lebih positif daripada pujian terbatas yang disampaikan.", "Terrible tidak tersirat sebagai penilaian paling mungkin dari frasa tersebut.", "Kalimat tidak memberi informasi tentang usia restoran."]),
 ];
 
 export const ENGLISH_B2_V2_QUIZZES: Record<string, AssessmentQuestion[]> = {
@@ -71,6 +91,8 @@ export const ENGLISH_B2_V2_QUIZZES: Record<string, AssessmentQuestion[]> = {
   "eng-b2-4": b2Questions.slice(30, 40),
   "eng-b2-5": b2Questions.slice(40, 50),
   "eng-b2-6": b2Questions.slice(50, 60),
+  "eng-b2-7": b2Questions.slice(60, 70),
+  "eng-b2-8": b2Questions.slice(70, 80),
 };
 
 const writingRubric = A1_V2_ESSAY_RUBRIC;
@@ -227,6 +249,54 @@ Chair: We need to decide whether to test later opening hours at the learning cen
         "Nyatakan tujuan dan tindakan atau tenggat yang relevan secara jelas.",
         "Gunakan register profesional yang konsisten dan hindari ungkapan terlalu santai.",
         "Pilih sapaan serta penutup formal yang sesuai dengan konvensi atau panduan penerima.",
+      ],
+    },
+  ],
+  "eng-b2-7": [
+    {
+      id: "eng-b2-7-w1",
+      prompt: "For the topic “Should a community centre test one evening study session?”, write a five-point presentation plan followed by an opening and clear signposting. Keep the whole response to 120–150 words. Make the purpose, agenda, transitions, and intended conclusion clear.",
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis 120–150 kata dan berikan tepat lima poin dalam rencana.",
+        "Nyatakan hook atau pembuka yang relevan, tujuan, dan agenda presentasi.",
+        "Gunakan signposting untuk menunjukkan transisi antarbagian dan penutup yang akan dicapai.",
+        "Pastikan isi tetap berfokus pada topik dan tidak mengarang data atau hasil nyata.",
+      ],
+    },
+    {
+      id: "eng-b2-7-w2",
+      prompt: "Write a ten-line dialogue for a discussion about whether a community centre should test one evening study session. Include a polite challenge, partial agreement, and a line that builds on the other speaker's idea. Keep the disagreement focused on reasons, not people.",
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis tepat sepuluh baris dialog yang saling menanggapi.",
+        "Sertakan tantangan sopan dan pengakuan sebagian terhadap poin lawan bicara.",
+        "Bangun satu gagasan peserta lain dengan alasan atau langkah lanjutan yang relevan.",
+        "Jaga nada profesional dan bedakan kritik terhadap argumen dari serangan pribadi.",
+      ],
+    },
+  ],
+  "eng-b2-8": [
+    {
+      id: "eng-b2-8-w1",
+      prompt: "Write a 250–300-word argumentative essay on whether a community centre should test one evening study session. Include a clear thesis, original illustrative evidence labelled as an example (not real data), a fair counterargument, a reasoned rebuttal, cohesive paragraphs, and a conclusion.",
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis esai 250–300 kata dengan tesis yang menjawab pertanyaan.",
+        "Gunakan bukti ilustratif karangan sendiri dan jangan menyajikannya sebagai data nyata.",
+        "Sajikan counterargument secara adil lalu jawab melalui rebuttal beralasan.",
+        "Periksa kohesi, atribusi bila memakai sumber, batas klaim, dan kesimpulan yang mengikuti argumen.",
+      ],
+    },
+    {
+      id: "eng-b2-8-w2",
+      prompt: "Prepare an outline for a three-minute talk on your capstone topic. Present the outline as points, add five complete opening sentences that state the hook, purpose, and agenda, and write one response to an anticipated objection.",
+      rubric: writingRubric,
+      reviewPoints: [
+        "Susun outline berupa poin yang dapat disampaikan dalam talk tiga menit.",
+        "Tulis tepat lima kalimat pembuka yang mencakup hook, tujuan, dan agenda.",
+        "Sertakan satu jawaban terhadap keberatan yang diantisipasi dengan alasan dan batas klaim.",
+        "Pastikan struktur, signposting, dan simpulan mendukung tesis capstone.",
       ],
     },
   ],
