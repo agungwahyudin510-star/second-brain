@@ -22,11 +22,33 @@ const b2Questions: AssessmentQuestion[] = [
   qe("eng-b2-2-q08", "Past deduction • Must have", "The streets are wet, and the weather station recorded rainfall overnight. It ___ during the night.", ["must rain", "should rain", "must have rained", "can't have rained"], 2, "Must have rained menyatakan kesimpulan kuat tentang kejadian lampau yang dikonfirmasi oleh catatan cuaca.", ["Must rain adalah deduction tentang kini atau masa depan, bukan kejadian yang tercatat semalam.", "Should rain menyatakan ekspektasi, bukan inferensi tentang kejadian lampau yang sudah tercatat.", "Can't have rained bertentangan dengan catatan cuaca yang mengonfirmasi hujan."]),
   qe("eng-b2-2-q09", "Past modals • Should have", "You ___ have told me earlier, but you didn't; now it's too late.", ["mustn't", "can't", "needn't", "should"], 3, "Should have told menyatakan tindakan yang seharusnya dilakukan, tetapi tidak dilakukan.", ["Mustn't have berarti larangan atau kesimpulan negatif, bukan kritik ini.", "Can't have menyatakan ketidakmungkinan atau deduction, bukan tindakan yang seharusnya.", "Needn't have menyatakan tindakan sudah dilakukan tetapi tidak diperlukan, bertentangan dengan but you didn't."]),
   qe("eng-b2-2-q10", "Relative clauses • Non-defining", "My brother, ___ lives in Canada, is a nurse.", ["who", "that", "whom", "which"], 0, "Who menjadi subjek klausa non-defining yang memberi informasi tambahan tentang brother.", ["That tidak digunakan dalam non-defining relative clause setelah koma.", "Whom adalah bentuk objek, sedangkan pronoun di sini menjadi subjek lives.", "Which tidak digunakan untuk merujuk orang dalam klausa ini."]),
+  qe("eng-b2-3-q01", "Collocations • Make and do", "Scientists are ___ research on the vaccine.", ["making", "doing", "taking", "giving"], 1, "Do research adalah kolokasi untuk melakukan penelitian.", ["Make tidak menjadi pasangan umum untuk research dalam kalimat ini.", "Take research tidak cocok dengan makna melakukan penelitian.", "Give research tidak menyatakan kegiatan meneliti."]),
+  qe("eng-b2-3-q02", "Collocations • Adjective and noun", "There was ___ rain all night.", ["strong", "big", "heavy", "high"], 2, "Heavy rain adalah kolokasi umum untuk hujan deras.", ["Strong biasanya berpasangan dengan wind, bukan rain dalam frasa ini.", "Big tidak menjadi kolokasi adjective-noun yang lazim di sini.", "High tidak digunakan untuk menerangkan rain pada makna ini."]),
+  qe("eng-b2-3-q03", "Phrasal verbs • Put off", "We had to ___ the meeting because of the storm.", ["put off", "put out", "put up", "put in"], 0, "Put off berarti menunda, sesuai alasan badai.", ["Put out biasanya berarti memadamkan atau mengeluarkan, bukan menunda rapat.", "Put up tidak menyatakan penundaan rapat dalam konteks ini.", "Put in berarti memasukkan atau mengajukan, bukan menunda."]),
+  qe("eng-b2-3-q04", "Phrasal verbs • Come up with", "She came ___ with a creative solution.", ["across", "over", "round", "up"], 3, "Come up with berarti menghasilkan atau menemukan gagasan/solusi.", ["Come across with bukan pola untuk menyatakan menghasilkan solusi.", "Come over with tidak membentuk phrasal verb yang sesuai makna ini.", "Come round with tidak digunakan untuk menyatakan mencetuskan solusi."]),
+  qe("eng-b2-3-q05", "Phrasal verbs • Pronoun position", "Choose the grammatically correct sentence.", ["She turned down it.", "She turned it down.", "She turned down it politely it.", "She down turned it."], 1, "Turn down adalah separable; object pronoun harus berada di antara verb dan particle.", ["Object pronoun it tidak diletakkan setelah particle pada pola ini.", "Susunan ini menambahkan it kedua dan tidak gramatikal.", "Particle down tidak mendahului verb turned pada phrasal verb ini."]),
+  qe("eng-b2-3-q06", "Word families • Noun form", "The noun form of 'decide' is ___.", ["decision", "decisive", "decidedly", "decided"], 0, "Decision adalah noun dalam keluarga kata decide.", ["Decisive adalah adjective.", "Decidedly adalah adverb.", "Decided adalah bentuk past tense/past participle verb."]),
+  qe("eng-b2-3-q07", "Affixes • Negative prefixes", "The opposite of 'possible' is ___.", ["unpossible", "dispossible", "impossible", "nonpossible"], 2, "Impossible adalah bentuk baku yang berarti tidak mungkin.", ["Unpossible bukan bentuk standar yang digunakan untuk makna ini.", "Dispossible bukan kata yang membentuk lawan possible.", "Nonpossible bukan bentuk umum untuk antonim possible dalam kalimat ini."]),
+  qe("eng-b2-3-q08", "Connotation • Negative meaning", "Which word describes someone who is careful with money in a NEGATIVE way?", ["thrifty", "economical", "frugal", "stingy"], 3, "Stingy menyampaikan penilaian negatif bahwa seseorang enggan membelanjakan atau berbagi.", ["Thrifty biasanya bernada positif atau netral tentang pengelolaan uang.", "Economical biasanya berarti hemat atau efisien, bukan celaan.", "Frugal sering bernada netral atau positif tentang hidup hemat."]),
+  qe("eng-b2-3-q09", "Register • Formal vocabulary", "Which verb is more formal than 'buy'?", ["purchase", "get", "grab", "pick up"], 0, "Purchase memiliki register lebih formal daripada buy.", ["Get bersifat umum dan lebih percakapan.", "Grab bernada informal dan dapat menekankan tindakan cepat.", "Pick up biasanya terdengar lebih percakapan daripada purchase."]),
+  qe("eng-b2-3-q10", "Phrasal verbs • Turn down", "He turned down the offer. This means he ___.", ["accepted the offer", "ignored the offer by mistake", "refused the offer", "increased the offer"], 2, "Turn down an offer berarti menolak tawaran.", ["Accepted the offer memiliki makna berlawanan.", "Ignored by mistake berarti tidak memperhatikan, bukan menolak secara sengaja.", "Increased the offer berarti menaikkan nilai tawaran, bukan menolaknya."]),
+  qe("eng-b2-4-q01", "Argument structure • Claim", "In an argument, a claim is ___.", ["a question used only to introduce the topic", "an example from daily life used to illustrate a point", "the writer's personal emotional reaction to the topic", "a statement the writer asks readers to accept"], 3, "Claim adalah pernyataan atau posisi yang penulis ingin pembaca terima.", ["Pertanyaan pembuka tidak dengan sendirinya menyatakan posisi yang ingin didukung.", "Contoh dapat menjadi ilustrasi atau bukti, bukan posisi utama.", "Reaksi emosional penulis bukan definisi klaim."]),
+  qe("eng-b2-4-q02", "Evidence • Study quality", "Which is the strongest type of evidence for a broad claim about a population?", ["a single personal story from one visitor", "results from a large, well-designed study", "a friend's strong opinion shared with the group", "a rumour repeated online by several users"], 1, "Penelitian yang dirancang baik dan relevan biasanya memberi dukungan lebih sistematis untuk klaim populasi daripada opini atau rumor.", ["Satu kisah pribadi menunjukkan pengalaman individu, bukan bukti paling kuat untuk klaim populasi.", "Opini teman tidak dengan sendirinya menunjukkan metode atau bukti yang dapat diuji.", "Pengulangan rumor tidak membuktikan kebenaran."]),
+  qe("eng-b2-4-q03", "Evidence • Correlation and causation", "Ice-cream sales and sunburn cases both rise in summer. What can we conclude?", ["Eating ice cream is the direct cause of sunburn in summer.", "Sunburn is the direct cause of higher ice-cream sales.", "The two patterns may both be linked to hot summer weather.", "Higher sales make the local weather change by themselves."], 2, "Cuaca panas dapat menjadi faktor bersama; pola bersamaan saja tidak menetapkan sebab-akibat.", ["Kenaikan bersama tidak membuktikan bahwa makan es krim menyebabkan sunburn.", "Kenaikan bersama tidak membuktikan bahwa sunburn menyebabkan penjualan es krim.", "Penjualan es krim tidak mengubah cuaca dalam contoh ini."]),
+  qe("eng-b2-4-q04", "Fallacies • Ad hominem", "'You can't trust her proposal because she dresses badly.' This is ___.", ["a personal attack that avoids addressing the proposal", "strong evidence that directly supports the proposal", "a fair counterargument that answers the writer's reasons", "a neutral summary that accurately states the proposal"], 0, "Alasan menyerang penampilan orang, bukan menilai alasan dalam proposal.", ["Ini bukan bukti relevan yang mendukung proposal.", "Serangan pada pakaian tidak menjawab alasan penulis, sehingga bukan counterargument yang adil.", "Kalimat tersebut menilai orang, bukan merangkum proposal secara netral."]),
+  qe("eng-b2-4-q05", "Fallacies • False dilemma", "'Either we ban all cars or the city will die.' This is a ___.", ["balanced view", "hasty summary", "false dilemma", "causal argument"], 2, "Kalimat menyajikan dua pilihan ekstrem seolah tidak ada alternatif lain.", ["Balanced view mempertimbangkan lebih dari satu sisi secara wajar.", "Hasty summary bukan nama pola pilihan sempit yang digunakan di sini.", "Klaim tidak menunjukkan bukti hubungan sebab-akibat yang menjadi fokus pertanyaan."]),
+  qe("eng-b2-4-q06", "Tone • Sarcasm", "'Oh great, another meeting that could have been an email.' The tone is ___.", ["admiring", "neutral", "joyful", "sarcastic"], 3, "Pujian great berkontras dengan keluhan tentang rapat yang dianggap tidak perlu, menandakan sarkasme.", ["Admiring berarti memuji dengan tulus dan tidak sesuai kontras kalimat.", "Neutral tidak mencerminkan evaluasi negatif yang tersirat.", "Joyful tidak cocok dengan keluhan tentang rapat tambahan."]),
+  qe("eng-b2-4-q07", "Implication • Attitude", "'I suppose the food was edible.' The speaker implies the food was ___.", ["not very good", "excellent", "surprisingly cheap", "too spicy"], 0, "I suppose dan edible saja menyiratkan pujian yang sangat terbatas, kemungkinan makanan tidak terlalu enak.", ["Excellent bertentangan dengan pujian yang dibatasi oleh edible.", "Kalimat tidak menyebut harga.", "Kalimat tidak memberi petunjuk tentang tingkat kepedasan."]),
+  qe("eng-b2-4-q08", "Fallacies • Hasty generalization", "'I met two rude waiters, so all waiters are rude.' This is ___.", ["a reasonable conclusion based on several similar examples", "a hasty generalization from only two brief encounters", "strong evidence based on a representative local sample", "a fair comparison between two carefully matched local groups"], 1, "Dua pengalaman terbatas tidak cukup untuk menyimpulkan sifat semua pelayan.", ["Kesimpulan universal tidak didukung beberapa contoh yang memadai.", "Kalimat memperluas dua pengalaman menjadi klaim tentang seluruh kelompok.", "Dua pertemuan bukan sampel representatif yang menunjukkan bukti kuat.", "Kalimat tidak membandingkan dua kelompok yang dipadankan."]),
+  qe("eng-b2-4-q09", "Fallacies • Bandwagon", "'Everyone is buying this phone, so it must be the best.' This is ___.", ["an appeal to authority without a relevant source", "an appeal to fear about an unlikely danger", "circular reasoning that merely repeats the claim", "a bandwagon appeal based solely on popularity"], 3, "Argumen memakai popularitas sebagai bukti bahwa produk adalah yang terbaik.", ["Tidak ada ahli atau otoritas yang dikutip.", "Kalimat tidak membangkitkan rasa takut.", "Alasan bukan pengulangan klaim dalam bentuk yang sama.", "Popularitas pembelian tidak membuktikan kualitas terbaik."]),
+  qe("eng-b2-4-q10", "Critical response • Evaluation", "A good critical response to an article should ___.", ["repeat the writer's points without evaluating the evidence", "evaluate the evidence and reasoning with fairness", "attack the writer instead of assessing the claims", "avoid giving reasons or explaining a position to readers"], 1, "Respons kritis menilai bukti dan penalaran secara adil dengan alasan.", ["Mengulang poin tanpa evaluasi hanya membuat ringkasan.", "Menyerang penulis tidak mengevaluasi klaim atau dukungan.", "Respons kritis perlu alasan, bukan menghindarinya."]),
 ];
 
 export const ENGLISH_B2_V2_QUIZZES: Record<string, AssessmentQuestion[]> = {
   "eng-b2-1": b2Questions.slice(0, 10),
-  "eng-b2-2": b2Questions.slice(10),
+  "eng-b2-2": b2Questions.slice(10, 20),
+  "eng-b2-3": b2Questions.slice(20, 30),
+  "eng-b2-4": b2Questions.slice(30, 40),
 };
 
 const writingRubric = A1_V2_ESSAY_RUBRIC;
@@ -77,6 +99,59 @@ export const ENGLISH_B2_V2_ESSAYS: Record<string, EssayPrompt[]> = {
         "Gunakan third conditional untuk hasil lampau yang berbeda dari kenyataan.",
         "Gunakan mixed conditional untuk menghubungkan kondisi lampau dengan dampak kini atau sebaliknya.",
         "Gunakan wish sesuai waktu penyesalan dan periksa konsistensi garis waktu serta kejelasan refleksi.",
+      ],
+    },
+  ],
+  "eng-b2-3": [
+    {
+      id: "eng-b2-3-w1",
+      prompt: `Rewrite this six-sentence paragraph using suitable collocations, phrasal verbs, and context-appropriate synonyms while preserving its meaning:
+"I did work on a work plan. I made a choice about the plan. I looked at a problem in the plan. I made an idea for a fix. I put the meeting off because the plan was not ready. I did more work and made progress on the plan."`,
+      rubric: writingRubric,
+      reviewPoints: [
+        "Pertahankan keenam gagasan utama dari paragraf asal tanpa menambah fakta baru.",
+        "Ganti frasa berulang atau terlalu umum dengan kolokasi dan phrasal verbs yang sesuai konteks.",
+        "Gunakan sinonim yang menjaga makna, tingkat kepastian, dan register.",
+        "Periksa posisi objek pada phrasal verb, kelas kata, ejaan, dan kelancaran paragraf.",
+      ],
+    },
+    {
+      id: "eng-b2-3-w2",
+      prompt: "Write eight sentences about your work or studies. Use at least six suitable collocations or phrasal verbs from this chapter, and make their meanings clear from context.",
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis tepat delapan kalimat yang membentuk uraian tentang pekerjaan atau studi.",
+        "Gunakan sekurang-kurangnya enam kolokasi atau phrasal verbs secara alami.",
+        "Pastikan kelas kata, posisi objek pronomina, dan pasangan kata tepat.",
+        "Variasikan kosakata tanpa mengubah maksud; periksa tata bahasa dan kohesi.",
+      ],
+    },
+  ],
+  "eng-b2-4": [
+    {
+      id: "eng-b2-4-w1",
+      prompt: `Write an eight-sentence critical response to the argument below. Evaluate its claim and evidence, identify one reasoning fallacy, and give a proportionate conclusion.
+"Every student needs a new indoor cycle room at the college. Some classmates said they avoid cycling in rain, so the current rack is useless for everyone. Either the college builds the room this month or it does not care about student safety. A shop sells locks, and its owner says this plan is the only sensible choice. Many students like the idea, which proves it will solve transport problems. Anyone who questions the proposal clearly wants students to arrive late. The college should spend its whole facilities budget on the room before considering any other option."`,
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis tepat delapan kalimat dan nyatakan klaim penulis secara adil.",
+        "Nilai apakah bukti yang diberikan relevan dan cukup untuk mendukung cakupan klaim.",
+        "Identifikasi satu pola penalaran yang lemah dan jelaskan alasannya, bukan hanya memberi label.",
+        "Simpulkan secara proporsional dengan membedakan hal yang didukung dan yang belum terbukti.",
+      ],
+    },
+    {
+      id: "eng-b2-4-w2",
+      prompt: `For each statement, write one or two sentences explaining its tone and a plausible implication. Note when context could support more than one interpretation.
+1. "Oh, wonderful—another form to complete before we can begin."
+2. "The room is rather warm."
+3. "The proposal is ambitious, but its schedule remains unclear."`,
+      rubric: writingRubric,
+      reviewPoints: [
+        "Beri penjelasan satu atau dua kalimat untuk masing-masing dari tiga pernyataan.",
+        "Bedakan nada (sikap yang terdengar) dari makna literal dan implikasi.",
+        "Tunjukkan kata atau konteks yang menjadi dasar tafsir, serta hindari klaim pasti bila tafsir alternatif mungkin.",
+        "Gunakan istilah evaluatif secara tepat dan tulis penjelasan yang jelas.",
       ],
     },
   ],
