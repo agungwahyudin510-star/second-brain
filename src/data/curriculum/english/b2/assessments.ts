@@ -42,6 +42,26 @@ const b2Questions: AssessmentQuestion[] = [
   qe("eng-b2-4-q08", "Fallacies • Hasty generalization", "'I met two rude waiters, so all waiters are rude.' This is ___.", ["a reasonable conclusion based on several similar examples", "a hasty generalization from only two brief encounters", "strong evidence based on a representative local sample", "a fair comparison between two carefully matched local groups"], 1, "Dua pengalaman terbatas tidak cukup untuk menyimpulkan sifat semua pelayan.", ["Kesimpulan universal tidak didukung beberapa contoh yang memadai.", "Kalimat memperluas dua pengalaman menjadi klaim tentang seluruh kelompok.", "Dua pertemuan bukan sampel representatif yang menunjukkan bukti kuat.", "Kalimat tidak membandingkan dua kelompok yang dipadankan."]),
   qe("eng-b2-4-q09", "Fallacies • Bandwagon", "'Everyone is buying this phone, so it must be the best.' This is ___.", ["an appeal to authority without a relevant source", "an appeal to fear about an unlikely danger", "circular reasoning that merely repeats the claim", "a bandwagon appeal based solely on popularity"], 3, "Argumen memakai popularitas sebagai bukti bahwa produk adalah yang terbaik.", ["Tidak ada ahli atau otoritas yang dikutip.", "Kalimat tidak membangkitkan rasa takut.", "Alasan bukan pengulangan klaim dalam bentuk yang sama.", "Popularitas pembelian tidak membuktikan kualitas terbaik."]),
   qe("eng-b2-4-q10", "Critical response • Evaluation", "A good critical response to an article should ___.", ["repeat the writer's points without evaluating the evidence", "evaluate the evidence and reasoning with fairness", "attack the writer instead of assessing the claims", "avoid giving reasons or explaining a position to readers"], 1, "Respons kritis menilai bukti dan penalaran secara adil dengan alasan.", ["Mengulang poin tanpa evaluasi hanya membuat ringkasan.", "Menyerang penulis tidak mengevaluasi klaim atau dukungan.", "Respons kritis perlu alasan, bukan menghindarinya."]),
+  qe("eng-b2-5-q01", "Listening • Discussion signposts", "'Moving on to the next point' is a ___.", ["phrase that signals the speaker is about to finish", "short expression that gives a personal opinion", "signpost that shifts the discussion to another topic", "filler that shows the speaker is searching for a word"], 2, "Moving on to the next point menandai peralihan ke pokok bahasan lain.", ["Frasa itu mengarahkan diskusi ke topik berikutnya, bukan menandai penutupan.", "Ungkapan ini bukan opini pribadi tentang topik.", "Frasa tersebut bukan filler untuk mencari kata."]),
+  qe("eng-b2-5-q02", "Listening • Signalling a conclusion", "'To sum up' signals that the speaker is ___.", ["about to give a summary or conclusion", "starting a new topic for discussion", "introducing a specific example", "asking another participant a question"], 0, "To sum up biasanya memperkenalkan rangkuman atau simpulan.", ["Frasa itu tidak memperkenalkan topik baru.", "Frasa itu bukan penanda contoh seperti for instance.", "Frasa itu sendiri bukan pertanyaan untuk peserta lain."]),
+  qe("eng-b2-5-q03", "Listening • Speaker stance", "'I'm not entirely convinced' shows the speaker ___.", ["fully agrees with the proposal", "has no view about the proposal", "is very excited about the proposal", "has some doubt about the proposal"], 3, "Not entirely convinced menunjukkan keraguan atau keberatan yang belum sepenuhnya teratasi.", ["Frasa itu menyatakan keraguan, bukan persetujuan penuh.", "Pembicara memberi petunjuk sikap, jadi bukan tanpa pandangan.", "Kata-kata tersebut tidak menunjukkan antusiasme kuat."]),
+  qe("eng-b2-5-q04", "Listening • Attitude and prosody", "After a disappointing event, a speaker says 'Well... it was interesting' with a long pause and falling tone. The likely attitude is ___.", ["open and genuine enthusiasm about the event", "polite lack of enthusiasm about the event", "open anger directed at the organisers", "great excitement about attending again"], 1, "Konteks mengecewakan, jeda panjang, dan nada turun membuat pujian terdengar sopan tetapi kurang antusias.", ["Konteks dan jeda melemahkan tafsir sebagai antusiasme tulus.", "Tidak ada petunjuk kemarahan terbuka terhadap penyelenggara.", "Tidak ada pernyataan bahwa pembicara sangat bersemangat untuk hadir lagi."]),
+  qe("eng-b2-5-q05", "Listening • Indirect meaning", "'It's a bit warm in here.' The speaker probably wants someone to ___.", ["open a window or use a fan", "leave the room immediately", "switch off all the lights", "bring some hot drinks"], 0, "Dalam konteks ruangan hangat, ujaran itu mungkin mengisyaratkan permintaan untuk mendinginkan ruangan.", ["Tidak ada petunjuk bahwa seseorang harus meninggalkan ruangan.", "Mematikan lampu tidak berkaitan langsung dengan suhu.", "Minuman panas tidak menjawab isyarat untuk mengurangi rasa hangat."]),
+  qe("eng-b2-5-q06", "Listening • Indirect requests", "'Could you pass the salt?' is mainly ___.", ["a question about someone's physical ability", "a complaint about the food's flavour", "a statement describing the salt on the table", "a polite request to pass the salt, please"], 3, "Dalam konteks makan, Could you pass the salt? lazim berfungsi sebagai permintaan sopan.", ["Dalam konteks ini, pembicara meminta tindakan, bukan menguji kemampuan.", "Kalimat itu tidak mengeluhkan rasa makanan.", "Kalimat itu meminta tindakan, bukan sekadar mendeskripsikan garam."]),
+  qe("eng-b2-5-q07", "Listening • Note-taking strategy", "Which is the best way to take notes while listening?", ["write down every single word the speaker says", "write key ideas, key words, and abbreviations", "write only the numbers mentioned in the talk", "write nothing and rely entirely on memory"], 1, "Kata kunci dan singkatan membantu menangkap gagasan tanpa menyalin seluruh ujaran.", ["Menyalin setiap kata dapat membuat pendengar tertinggal dari alur.", "Angka saja tidak cukup untuk menyimpan hubungan antargagasan.", "Mengandalkan ingatan saja dapat membuat rincian penting terlupa."]),
+  qe("eng-b2-5-q08", "Listening • Note-taking abbreviations", "In personal notes, 'w/' usually means ___.", ["without", "while", "with", "why"], 2, "Dalam singkatan catatan yang diminta di bab ini, w/ berarti with.", ["Without berarti tanpa dan bukan kepanjangan singkatan ini.", "While berarti sementara dan bukan arti w/ pada konteks ini.", "Why berarti mengapa dan bukan arti singkatan tersebut."]),
+  qe("eng-b2-5-q09", "Listening • Accent variation", "Different English accents can vary in ___.", ["grammar rules only, with no sound differences", "spelling only, with identical spoken patterns", "topic choices only, regardless of pronunciation", "pronunciation, sounds, and rhythm across speech"], 3, "Aksen dapat berbeda dalam pengucapan, termasuk bunyi dan ritme.", ["Variasi aksen tidak terbatas pada aturan tata bahasa.", "Pilihan ejaan saja tidak menggambarkan perbedaan pengucapan.", "Pilihan topik bukan penentu utama perbedaan aksen."]),
+  qe("eng-b2-5-q10", "Listening • Spoken summary", "A good spoken summary includes ___.", ["the main points expressed in your own words", "every example and detail from the full talk", "the speaker's exact wording for each sentence", "your personal story instead of the speaker's ideas"], 0, "Ringkasan menyampaikan gagasan utama secara akurat dengan kata-kata sendiri.", ["Ringkasan memilih poin penting, bukan setiap contoh dan rincian.", "Kata-kata persis merupakan transkrip, bukan ringkasan.", "Pengalaman pribadi tidak menggantikan isi yang diringkas."]),
+  qe("eng-b2-6-q01", "Writing • Formal register", "Which sentence is more formal in an academic report?", ["We really can't say for sure from this small sample.", "The available sample does not permit a firm conclusion.", "Nobody really knows because the sample is kind of small.", "We don't know exactly, since the sample isn't very big."], 1, "The available sample does not permit a firm conclusion menggunakan diksi dan struktur yang lebih formal.", ["Really dan can't terdengar lebih percakapan daripada bentuk formal.", "Nobody really knows dan kind of bersifat informal.", "Don't dan isn't adalah kontraksi, sementara very big kurang formal daripada limited."]),
+  qe("eng-b2-6-q02", "Writing • Thesis statements", "A thesis statement should ___.", ["list every source that will appear in the essay", "ask a question without stating the writer's position", "summarise only the conclusion at the end", "state the essay's central argument clearly"], 3, "Tesis menyatakan argumen utama yang akan dikembangkan dalam esai.", ["Daftar sumber bukan fungsi tesis.", "Pertanyaan saja tidak menyatakan posisi yang akan dibela.", "Tesis memberi arah argumen, bukan hanya merangkum bagian akhir."]),
+  qe("eng-b2-6-q03", "Writing • Body paragraph structure", "In a basic argumentative essay, a body paragraph typically begins with ___.", ["a topic sentence that clearly states the point", "a long quotation with no context or explanation", "the full conclusion of the entire essay", "a complete list of references for every section"], 0, "Kalimat topik memperkenalkan point utama paragraf sebelum dukungan dan penjelasan.", ["Kutipan panjang tanpa konteks tidak menyatakan fokus paragraf dengan jelas.", "Kesimpulan esai tidak biasanya menjadi pembuka paragraf isi.", "Daftar referensi berada pada bagian tersendiri, bukan awal tiap paragraf."]),
+  qe("eng-b2-6-q04", "Writing • Reporting verbs", "Which reporting verb is most neutral for simply reporting information?", ["claims", "insists", "states", "admits"], 2, "States melaporkan isi secara langsung tanpa menekankan desakan atau pengakuan.", ["Claims dapat menyiratkan bahwa pernyataan masih perlu dinilai atau dibuktikan.", "Insists menekankan desakan atau penegasan.", "Admits menyiratkan pengakuan atas sesuatu yang sebelumnya tidak diakui."]),
+  qe("eng-b2-6-q05", "Writing • Academic integrity", "Which action avoids plagiarism when using another writer's idea?", ["copying a paragraph without identifying its source", "changing a few words but keeping the source hidden", "using the idea without naming the original writer", "paraphrasing the idea and acknowledging its source"], 3, "Parafrasa dengan atribusi menyampaikan kembali ide sambil mengakui pemilik gagasan.", ["Menyalin tanpa sumber tidak memberi atribusi.", "Mengganti beberapa kata tanpa sumber tetap bukan penggunaan yang berintegritas.", "Menggunakan gagasan tanpa menyebut penulis menghilangkan atribusi."]),
+  qe("eng-b2-6-q06", "Writing • Cohesion", "Which linker introduces a contrasting idea?", ["Moreover", "However", "Therefore", "Similarly"], 1, "However menandai kontras dengan gagasan sebelumnya.", ["Moreover menambahkan informasi.", "Therefore menyatakan akibat atau kesimpulan.", "Similarly menunjukkan kemiripan."]),
+  qe("eng-b2-6-q07", "Writing • Conclusions", "A conclusion should NOT ___.", ["introduce a new argument not supported in the essay", "restate the thesis clearly in fresh wording", "briefly summarise the main points already discussed", "end with a broader implication supported by the essay"], 0, "Kesimpulan tidak seharusnya memperkenalkan argumen baru yang belum didukung.", ["Menyatakan kembali tesis dengan kata berbeda merupakan fungsi kesimpulan.", "Rangkuman poin utama sesuai fungsi kesimpulan.", "Implikasi yang mengikuti pembahasan dapat menjadi penutup yang sesuai."]),
+  qe("eng-b2-6-q08", "Writing • Subject-verb agreement", "The number of applicants ___ increased.", ["have", "are", "has", "were"], 2, "Subjek inti number berbentuk tunggal sehingga menggunakan has.", ["Have memerlukan subjek jamak.", "Are tidak membentuk present perfect dan tidak cocok dengan subjek tunggal.", "Were adalah bentuk lampau jamak dan tidak cocok dengan struktur kalimat."]),
+  qe("eng-b2-6-q09", "Writing • Formal email closing", "In the British convention used here, which closing is conventionally paired with 'Dear Sir or Madam'?", ["Cheers", "Yours faithfully", "See ya", "Later"], 1, "Yours faithfully lazim dipasangkan dengan Dear Sir or Madam dalam konvensi British yang menjadi acuan soal ini; konvensi regional lain dapat berbeda [PERLU VERIFIKASI].", ["Cheers lebih santai daripada penutup surat formal dalam konvensi ini.", "See ya bersifat sangat informal.", "Later tidak sesuai sebagai penutup formal dalam konvensi ini."]),
+  qe("eng-b2-6-q10", "Writing • Revising", "The main purpose of revising an essay is to ___.", ["correct spelling errors and nothing else", "make the essay much longer than required", "replace the topic without improving the argument", "improve the argument, organisation, and clarity"], 3, "Revisi menilai serta memperbaiki isi, susunan, dan kejelasan, bukan sekadar kesalahan permukaan.", ["Ejaan termasuk proofreading dan bukan satu-satunya tujuan revisi.", "Memperpanjang tulisan bukan tujuan jika tidak menambah mutu.", "Mengganti topik tanpa memperbaiki argumen bukan tujuan revisi yang dimaksud."]),
 ];
 
 export const ENGLISH_B2_V2_QUIZZES: Record<string, AssessmentQuestion[]> = {
@@ -49,6 +69,8 @@ export const ENGLISH_B2_V2_QUIZZES: Record<string, AssessmentQuestion[]> = {
   "eng-b2-2": b2Questions.slice(10, 20),
   "eng-b2-3": b2Questions.slice(20, 30),
   "eng-b2-4": b2Questions.slice(30, 40),
+  "eng-b2-5": b2Questions.slice(40, 50),
+  "eng-b2-6": b2Questions.slice(50, 60),
 };
 
 const writingRubric = A1_V2_ESSAY_RUBRIC;
@@ -152,6 +174,59 @@ export const ENGLISH_B2_V2_ESSAYS: Record<string, EssayPrompt[]> = {
         "Bedakan nada (sikap yang terdengar) dari makna literal dan implikasi.",
         "Tunjukkan kata atau konteks yang menjadi dasar tafsir, serta hindari klaim pasti bila tafsir alternatif mungkin.",
         "Gunakan istilah evaluatif secara tepat dan tulis penjelasan yang jelas.",
+      ],
+    },
+  ],
+  "eng-b2-5": [
+    {
+      id: "eng-b2-5-w1",
+      prompt: `Read this original 120–150-word discussion transcript. Take brief notes, then write a five- or six-sentence summary in your own words.
+
+Chair: We need to decide whether to test later opening hours at the learning centre. Some evening learners say they cannot arrive before work ends, but we have not collected feedback from everyone. The front desk team is concerned about staffing and would need a clear rota. One option is to open one evening each week for a short trial. During the trial, staff could note attendance, record any delays, and invite visitors to give brief feedback. We should not assume that one busy evening proves the plan will work all year. The building manager also wants to check transport arrangements before a date is chosen. If the trial is practical, the committee can review the notes and decide whether to extend it. For now, the group agrees to prepare a cost outline and ask staff about availability before making a final decision.`,
+      rubric: writingRubric,
+      reviewPoints: [
+        "Buat catatan singkat tentang usulan, keberatan, langkah uji coba, dan keputusan sementara.",
+        "Tulis ringkasan lima atau enam kalimat dengan kata sendiri tanpa menambah fakta.",
+        "Pertahankan batasan bahwa satu malam tidak membuktikan kelayakan sepanjang tahun.",
+        "Susun gagasan secara runtut dan bedakan usulan uji coba dari keputusan final.",
+      ],
+    },
+    {
+      id: "eng-b2-5-w2",
+      prompt: `For each indirect utterance below, write one or two sentences explaining its literal meaning and one plausible implied meaning. Note that context may allow other interpretations.
+1. "It's a bit warm in here."
+2. "Would you mind sending the notes when you have a moment?"
+3. "I'm afraid I already have another commitment that evening."`,
+      rubric: writingRubric,
+      reviewPoints: [
+        "Jelaskan arti literal dan satu kemungkinan makna tersirat untuk ketiga ujaran.",
+        "Gunakan konteks ujaran dan jangan menyatakan implikasi sebagai kepastian.",
+        "Bedakan permintaan tidak langsung dari pertanyaan literal bila sesuai.",
+        "Tulis satu atau dua kalimat yang jelas untuk setiap ujaran.",
+      ],
+    },
+  ],
+  "eng-b2-6": [
+    {
+      id: "eng-b2-6-w1",
+      prompt: `Write one academic paragraph of 120–150 words about whether a community centre should offer one evening study session each week. Include a clear thesis or topic sentence, original illustrative evidence (do not present it as real data), an explanation connecting the evidence to the claim, and a linking sentence. Use an appropriately cautious tone.`,
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis satu paragraf akademik sepanjang 120–150 kata dengan tesis atau kalimat topik yang jelas.",
+        "Gunakan bukti ilustratif karangan sendiri dan tandai sebagai contoh, bukan data nyata.",
+        "Jelaskan hubungan bukti dengan klaim dan pertahankan tingkat kepastian yang proporsional.",
+        "Akhiri dengan tautan ke argumen utama atau gagasan paragraf berikutnya.",
+      ],
+    },
+    {
+      id: "eng-b2-6-w2",
+      prompt: "Write an eight- to ten-sentence formal email or short report for a reader you do not know. State the purpose early, use an appropriate professional register, include any relevant action or deadline, and choose a suitable formal closing.",
+      rubric: writingRubric,
+      reviewPoints: [
+        "Tulis delapan sampai sepuluh kalimat untuk pembaca yang tidak dikenal.",
+        "Nyatakan tujuan dan tindakan atau tenggat yang relevan secara jelas.",
+        "Gunakan register profesional yang konsisten dan hindari ungkapan terlalu santai.",
+        "Pilih sapaan serta penutup formal yang sesuai dengan konvensi atau panduan penerima.",
       ],
     },
   ],
