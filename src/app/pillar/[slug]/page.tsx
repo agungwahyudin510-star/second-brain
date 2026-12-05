@@ -40,7 +40,7 @@ export default function PillarPage() {
             <h1 className="text-2xl font-bold">{pillar.title}</h1>
             <p className="text-sm text-zinc-500">{pillar.description}</p>
             {slug !== "ekonomi" && slug !== "psikologi" && slug !== "inggris" && <p className="mt-1 text-xs text-amber-400">Materi terstruktur untuk bidang ini sedang dikembangkan.</p>}
-            {slug === "inggris" && <p className="mt-1 text-xs text-sky-300">Jalur A1 aktif • A2–B2 masih berupa peta kurikulum.</p>}
+            {slug === "inggris" && <p className="mt-1 text-xs text-sky-300">Jalur A1–B2 aktif • materi dan kuis tersedia di semua level.</p>}
             {slug === "web3" && <p className="mt-1 text-xs text-violet-300">Fase 1 aktif • Fase 2–8 masih berupa roadmap.</p>}
           </div>
         </div>

@@ -66,6 +66,8 @@ export default function CurriculumPage() {
   const allA2ChaptersPassed = a2Modules.length === 8 && a2Modules.every((module) => hasPassedAttempt(attempts, module.id));
   const b1Modules = isEnglish ? modules.slice(16, 24) : [];
   const allB1ChaptersPassed = b1Modules.length === 8 && b1Modules.every((module) => hasPassedAttempt(attempts, module.id));
+  const b2Modules = isEnglish ? modules.slice(24, 32) : [];
+  const allB2ChaptersPassed = b2Modules.length === 8 && b2Modules.every((module) => hasPassedAttempt(attempts, module.id));
 
   return (
     <div className="space-y-6">
@@ -96,6 +98,9 @@ export default function CurriculumPage() {
           {isEnglish && (allB1ChaptersPassed
             ? <Link href="/pillar/inggris/exam/b1" className={btnCls("primary")}>Final assessment B1</Link>
             : <span aria-disabled="true" className={cn(btnCls("ghost"), "cursor-not-allowed opacity-50")}>Final assessment B1 (terkunci)</span>)}
+          {isEnglish && (allB2ChaptersPassed
+            ? <Link href="/pillar/inggris/exam/b2" className={btnCls("primary")}>Final assessment B2</Link>
+            : <span aria-disabled="true" className={cn(btnCls("ghost"), "cursor-not-allowed opacity-50")}>Final assessment B2 (terkunci)</span>)}
         </div>
       </div>
       <Card>
@@ -105,7 +110,7 @@ export default function CurriculumPage() {
         <div className="h-2 overflow-hidden rounded-full bg-zinc-800" role="progressbar" aria-label="Progres pelajaran" aria-valuenow={percentage} aria-valuemin={0} aria-valuemax={100}>
           <div className="h-full rounded-full bg-sky-500 transition-all" style={{ width: `${percentage}%` }} />
         </div>
-        <p className="mt-2 text-xs text-zinc-500">{isEnglish ? "Mode pengembangan: semua bab dengan materi tersedia dapat dibuka tanpa lulus kuis sebelumnya. Bab bertanda Peta belajar belum berisi materi lengkap. Hasil belajar merupakan estimasi, bukan sertifikasi CEFR." : isWeb3 ? "Mode pengembangan: semua bab Fase 1 dapat dibuka tanpa lulus kuis sebelumnya. Fase 2–8 saat ini berupa roadmap dan belum memiliki materi/kuis lengkap. Gunakan local chain/testnet; jangan gunakan private key atau dana sungguhan." : `Mode pengembangan: semua bab dengan materi tersedia dapat dibuka tanpa lulus kuis sebelumnya.${slug === "ekonomi" && FINAL_EXAM_QUESTIONS.length === 0 ? " Ujian akhir 30 soal lintas bab disiapkan pada tahap akhir kurikulum." : " Ujian akhir terbuka setelah semua bab lulus."}`} Durasi merupakan perkiraan.</p>
+        <p className="mt-2 text-xs text-zinc-500">{isEnglish ? "Materi dan kuis tersedia untuk semua level A1–B2. Semua bab dapat dibuka tanpa lulus kuis sebelumnya. Hasil belajar merupakan estimasi, bukan sertifikasi CEFR." : isWeb3 ? "Mode pengembangan: semua bab Fase 1 dapat dibuka tanpa lulus kuis sebelumnya. Fase 2–8 saat ini berupa roadmap dan belum memiliki materi/kuis lengkap. Gunakan local chain/testnet; jangan gunakan private key atau dana sungguhan." : `Mode pengembangan: semua bab dengan materi tersedia dapat dibuka tanpa lulus kuis sebelumnya.${slug === "ekonomi" && FINAL_EXAM_QUESTIONS.length === 0 ? " Ujian akhir 30 soal lintas bab disiapkan pada tahap akhir kurikulum." : " Ujian akhir terbuka setelah semua bab lulus."}`} Durasi merupakan perkiraan.</p>
       </Card>
 
       {courseError && <Card className="border-amber-500/30 text-sm text-amber-200">{courseError} Data lama tidak ditimpa.</Card>}

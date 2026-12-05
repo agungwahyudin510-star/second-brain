@@ -162,7 +162,7 @@ export default function Dashboard() {
         <div className="mt-4 h-2 overflow-hidden rounded-full bg-zinc-800" role="progressbar" aria-label="Progres materi A1 English" aria-valuenow={englishPct} aria-valuemin={0} aria-valuemax={100}>
           <div className="h-full bg-sky-500" style={{ width: `${englishPct}%` }} />
         </div>
-        <p className="mt-2 text-xs text-zinc-500">A2–B2 tersedia sebagai peta belajar dan belum dihitung dalam progres aktif.</p>
+        <p className="mt-2 text-xs text-zinc-500">Materi dan kuis tersedia untuk semua level A1–B2; progres materi pada kartu ini hanya menghitung A1.</p>
       </Card>
 
       <Card className="border-violet-500/20">
